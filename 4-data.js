@@ -2,7 +2,7 @@ window.KHABAR={
  "episode": {
   "title": "نشرة الجمعة 4 ديسمبر 2026",
   "date": "الجمعة 4 ديسمبر 2026",
-  "audio": "episode-2026-12-04.mp3",
+  "audio": "6-episode-2026-12-04.mp3",
   "durationLabel": "3:15",
   "intro": "السلام عليكم ورحمة الله. أهلاً بكم في نشرة الجمعة، الرابع من ديسمبر.",
   "sections": [
