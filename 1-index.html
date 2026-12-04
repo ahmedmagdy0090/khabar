@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خبر | بودكاست الأخبار اليومي</title>
+<meta name="description" content="نشرة أخبار عربية يومية مدتها دقيقتان، تُبنى تلقائياً بمسار عمل n8n من عدة مصادر.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">خ</span><span class="word">خبر</span><span class="tag"><span>نشرة صوتية تُبنى وحدها</span><span class="chip">EP 01 · KH-26</span></span></div>
+  <nav class="tabs" role="tablist" aria-label="الأقسام">
+    <button role="tab" data-tab="episode" aria-selected="true">الحلقة <small>Episode</small></button>
+    <button role="tab" data-tab="desk" aria-selected="false">غرفة الأخبار <small>News desk</small></button>
+    <button role="tab" data-tab="same" aria-selected="false">نفس الخبر؟ <small>Same story?</small></button>
+    <button role="tab" data-tab="feeds" aria-selected="false">المصادر <small>Feeds</small></button>
+    <button role="tab" data-tab="workflow" aria-selected="false">مسار العمل <small>Workflow</small></button>
+  </nav>
+</header>
+<main>
+  <section id="episode" class="panel" role="tabpanel">
+    <div class="card hero">
+      <p class="eyebrow">الحلقة الأولى</p>
+      <h1 id="ep-title"></h1>
+      <p id="ep-intro" class="lead"></p>
+      <div id="player" class="player"></div>
+    </div>
+    <div id="script" class="card"></div>
+  </section>
+  <section id="desk" class="panel" role="tabpanel" hidden>
+    <div class="card"><h2>غرفة الأخبار</h2><p class="muted">أخبار حلقة اليوم، مقسّمة بحسب النشرة.</p><div id="desk-list"></div></div>
+  </section>
+  <section id="same" class="panel" role="tabpanel" hidden>
+    <div class="card"><h2>نفس الخبر؟</h2><p class="muted" id="merged-note"></p>
+    <p class="muted">كل خبر يظهر هنا عندما تنقله جهتان مختلفتان على الأقل. يُدمج في خبر واحد ولا يُكرَّر.</p><div id="merged"></div></div>
+  </section>
+  <section id="feeds" class="panel" role="tabpanel" hidden>
+    <div class="card"><h2>المصادر</h2><p class="muted">خلاصات RSS التي يقرؤها المسار كل صباح.</p><ul id="feeds-list" class="feeds"></ul></div>
+  </section>
+  <section id="workflow" class="panel" role="tabpanel" hidden>
+    <div class="card"><h2>مسار العمل</h2><p class="muted">يعمل على n8n محلياً، ويحتاج مفتاح Gemini وبوت تيليجرام فقط.</p><ol id="steps" class="steps"></ol></div>
+  </section>
+</main>
+<footer>خبر · مشروع تخرج · الأخبار من مصادر خارجية منسوبة لأصحابها</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
