@@ -45,3 +45,12 @@ footer{text-align:center;color:var(--mut);font-size:12px;padding:24px 16px 40px}
 .player .meta{color:var(--mut);font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:left}
 .player .meta a{color:var(--acc)}
 .tag{display:flex;align-items:center;gap:8px}
+.word{display:flex;align-items:baseline;gap:10px;letter-spacing:.2px}
+.word b{color:var(--acc);font-weight:800}
+.brand{margin-bottom:16px}
+.tabs{gap:10px;border-top:1px solid var(--line);padding-top:6px}
+.tabs button{color:#cbd5e1;font-size:16px;font-weight:600;padding:10px 16px;border-bottom-width:3px;min-height:52px}
+.tabs button small{font-size:11px;opacity:.9;color:#9fb0c3;margin-top:3px}
+.tabs button:hover{color:#fff}
+.tabs button[aria-selected=true]{color:#fff}
+.tabs button[aria-selected=true] small{color:var(--acc)}
